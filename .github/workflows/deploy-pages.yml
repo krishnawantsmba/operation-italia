@@ -1,4 +1,4 @@
-name: Deploy Opération: Italia
+name: "Deploy Opération: Italia"
 
 on:
   push:
